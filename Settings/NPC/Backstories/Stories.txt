@@ -1,0 +1,53 @@
+ID	Race	Grades	Sex	Name	Desc	BeginYear	Perception	Physique	Charisma	Intelligence	Luck	Fight	Qi	SocialContact	Medicine	Cooking	Building	Farming	Mining	Art	Manual	DouFa	DanQi	Fabao	FightSkill	Barrier	Zhen	F1	F2	F3	F4	F5	F6	IsCreat
+ID	种族	阶段 0童年 1成年 2重大事件 	性别 0均可 1男 2女	名字	描述	触发开始年份	感知	体质	魅力	悟性	运气	战斗	气感	社交 （所有技能等级后面可以附加,X。X为热爱程度 1为热爱 2为痴迷）	医术	厨艺	建筑	农事	采掘	艺术	制造	斗法	丹器	御物	术法	护体	阵法	特性1	特性2	特性3	特性4	特性5	特性6	
+100800	Human	0	0	三国杀	从三国杀世界穿越而来的女将们	0	10	10	10	10	10	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	BeautifulFace2	GoodMentality	Anatman	Panda2	LunHui_60	LunHui_34	1
+100801	Human	1	0	安抚	君子乐胥，万邦之屏。/和鸾雍雍，万福攸同。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100802	Human	2	0	追忆	妾心所系，如月之恒。/终其永怀，恋心殷殷。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100803	Human	1	0	窃听	想欺我蔡氏，痴心妄想！/此人不漏锋芒，断不可留。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100804	Human	2	0	献州	献荆襄九郡，图一世之安。/丞相携天威而至，吾等安敢不降。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100805	Human	1	0	悲歌	制兹八拍兮拟排忧，何知曲成兮心转愁。/ 悲歌可以当泣，远望可以当归。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100806	Human	2	0	断肠	日东月西兮徒相望，不得相随兮空断肠。/流落异乡愁断肠。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100807	Human	1	0	守玺	天子之位，乃归刘汉。/吾父功盖寰区，然且不敢篡窃神器。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100808	Human	2	0	惠民	悬壶济世，施医救民 。/心系百姓，惠布山阳。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100809	Human	1	0	国色	请休息吧。/你累了。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100810	Human	2	0	流离	交给你了。/你来嘛。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100811	Human	1	0	离间	嗯哼/夫君，你要替妾身做主啊！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100812	Human	2	0	闭月	失礼啦。/羡慕吧。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100813	Human	1	0	雪恨	这炙热的鲜血，父亲，你可感觉得到？/取你首级，祭先父之灵。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100814	Human	2	0	虎啸	大仇未报，还不能放弃。/虎父无犬女！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100815	Human	1	0	矫诏	诏书在此，不得放肆！/妾身也是逼不得已，方才出此下策。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100816	Human	2	0	殚心	司马一族，其心可诛。/妾身，定为我大魏，鞠躬尽瘁，死而后已。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100817	Human	1	0	鸩毒	怪只怪你，不该生有皇子！/后宫之中，岂有你的位置？	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100818	Human	2	0	戚乱	带我召吾兄入宫，谁敢不从？/本后自有哥哥在外照应，有什么好担心的？	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100819	Human	1	0	集智	哼哼~/呵~	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100820	Human	2	0	奇才	奇才？刺客！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100821	Human	1	0	凤魄	对付你，用不着我家哥哥亲自上阵！/等我提枪上马，打你个落花流水！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100822	Human	2	0	马术	你可闪得过此一击！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100823	Human	1	0	闺秀	闺楼独看花月，倚窗顾影自怜。/闺中女子，亦可秀气英拔。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100824	Human	2	0	存嗣	存汉室之嗣，留汉室之本。/一切，便托付将军了！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100825	Human	1	0	谮毁	你可别不识抬举！/你也休想置身事外！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100826	Human	2	0	骄矜	是谁借给你的胆子？/就凭你、还想算计于我？！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100827	Human	1	0	结姻	夫君，身体要紧。/他好，我也好。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100828	Human	2	0	枭姬	哼。/看我的厉害。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100829	Human	1	0	贞烈	虽是妇人，亦当奋身一搏！/为雪前耻，不惜吾身！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100830	Human	2	0	秘计	此计，可歼敌精锐！/此举，可破敌之围	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100831	Human	1	0	福绵	人言吾吉人天相，福寿绵绵。/永理二子，当保大汉血脉长存。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100832	Human	2	0	怠宴	汝可于宫中多留几日无妨 / 胡氏受屈，吾亦心不安	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100833	Human	1	0	樵拾	樵前情窦开，君后寻迹来。/樵心遇郎君，妾心涟漪生。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100834	Human	2	0	燕语	伴君一生不寂寞。/感君一回顾，思君朝与暮。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100835	Human	1	0	红颜	lkd变hkd	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100836	Human	2	0	天香	接着哦～/替我挡着～	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100837	Human	1	0	问卦	阴阳相生相克，万事周而复始。/卦不能佳，可须异日。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100838	Human	2	0	伏诛	我连做梦都在等这一天呢。/既然来了，就别想走了。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100839	Human	1	0	绝情	你的死活与我何干？/无来无去，不悔不怨。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100840	Human	2	0	伤逝	无情者伤人，有情者自伤。/自损八百，可伤敌一千。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100841	Human	1	0	甚贤	愿尽己力，为君分忧。/抚慰军心，以安国事。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100842	Human	2	0	枪舞	父亲未尽之业，由我继续！/咆哮沙场，万夫不敌！	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100843	Human	1	0	倾国	凌波微步，罗袜生尘。/ 体迅飞凫，飘忽若神。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100844	Human	2	0	洛神	仿佛兮若轻云之蔽月。/飘飖兮若流风之回雪。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100845	Human	1	0	良姻	结得良姻，固吴基业。/君恩之命，妾身良姻之福。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100846	Human	2	0	箜声	窈窕淑女，箜篌有知。/箜篌声声，琴瑟和鸣。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100847	Human	1	0	祈禳	集母亲之智，效父亲之法，祈以七星。/仙甲既来，岂无仙术乎。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100848	Human	2	0	羽化	凤羽飞烟，乘化仙尘。/此乃仙人之物，不可轻弃。	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
+100849	Human	1	0	祸水	嗯哼哼，走不动了吗？/别走了，再玩一会儿嘛~	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	SonOfDestiny	LunHui_1	LunHui_43	LunHui_3	RunFast	DeepPotential	1
+100850	Human	2	0	倾城	哼，眼睛都直了呀~/我和你们真是投缘呐~	0	0	0	0	0	0	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	20,2	50,2	50,2	50,2	50,2	IronStomach	Cow_Big	LunHui_4	LunHui_2	Frog	LunHui_Kong_6	1
